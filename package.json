@@ -1,0 +1,76 @@
+{
+  "name": "spreview",
+  "displayName": "SPreview",
+  "description": "Svelte CEF UI previewer for game mod development (FiveM, RAGE:MP, alt:V, RedM)",
+  "version": "1.0.0",
+  "publisher": "BigNeekode",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BigNeekode/SPreview"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "svelte",
+    "cef",
+    "fivem",
+    "ragemp",
+    "altv",
+    "redm",
+    "game-mod",
+    "ui-preview"
+  ],
+  "main": "./out/extension.js",
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "activationEvents": [
+    "onLanguage:svelte"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "spreview.showPreview",
+        "title": "SPreview: Open CEF Preview",
+        "icon": "$(open-preview)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "spreview.showPreview",
+        "key": "ctrl+alt+v",
+        "mac": "cmd+alt+v",
+        "when": "editorLangId == svelte"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "spreview.showPreview",
+          "when": "editorLangId == svelte",
+          "group": "navigation"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "spreview.showPreview",
+          "when": "editorLangId == svelte",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  }
+}
