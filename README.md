@@ -70,6 +70,12 @@ npm run compile
 npm run watch
 ```
 
+## Support
+
+If you find this extension helpful, consider supporting the development:
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/niky_01)
+
 ## License
 
 MIT
